@@ -1,0 +1,57 @@
+@media (max-width: 768px) {
+  /* navbar */
+  .menu i {
+    display: block;
+    color: #fff;
+  }
+  .menu {
+    display: flex;
+    justify-content: end;
+    width: 100%;
+  }
+
+  nav ul {
+    display: none;
+  }
+
+  .allNavbar {
+    width: 100%;
+  }
+  #header {
+    width: 100%;
+  }
+
+  /* box  */
+
+  .box {
+    width: 400px;
+  }
+  .box p {
+    width: 450px;
+  }
+  /* About  */
+  .about {
+    flex-direction: column;
+  }
+  .about h2 {
+    padding-top: 50px;
+  }
+  .about img {
+    width: 100%;
+  }
+  .aboutTwo {
+    flex-direction: column;
+  }
+  .urlAbout img {
+    width: 70%;
+    margin-left: 10px;
+    top: 10px;
+  }
+  .urlAbout h4 {
+    font: 500 80px arial;
+  }
+  .aboutTwo img {
+    width: 100%;
+    margin-top: 30px;
+  }
+}

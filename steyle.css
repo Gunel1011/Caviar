@@ -1,0 +1,203 @@
+#header {
+  background: linear-gradient(#00000047, #0000005b), url(./img/hero-1.jpg);
+  height: 100vh;
+}
+.container {
+  width: 85%;
+  margin: 0 auto;
+}
+nav ul {
+  display: flex;
+  justify-content: space-between;
+  width: 700px;
+}
+.allNavbar {
+  position: fixed;
+  width: 100%;
+  background-color: #000000cf;
+  z-index: 99;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 10vh;
+}
+.navbar a {
+  color: #fff;
+  font: 500 14px arial;
+  transition: 0.4s;
+}
+nav a:hover {
+  color: red;
+}
+.logo a {
+  font: 700 24px arial;
+}
+
+/* box  */
+.box h1 {
+  color: #fff;
+  font: 600 50px arial;
+}
+.box p {
+  font: 500 16px arial;
+  color: #fff;
+
+  line-height: 1.9;
+  margin: 70px 0;
+  width: 70%;
+}
+.box {
+  width: 600px;
+  height: 100vh;
+  background-color: #0000005f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box a {
+  color: #000;
+  background-color: #fff;
+  padding: 20px 50px;
+  font: 600 15px arial;
+  transition: 0.4s;
+}
+.box a:hover {
+  color: red;
+}
+
+/* about */
+.about img {
+  width: 550px;
+  object-fit: cover;
+}
+.about h2 {
+  font: 700 36px arial;
+  color: #000;
+}
+.about h3,
+.aboutTwo h3 {
+  font: 600 12px arial;
+  text-transform: uppercase;
+  color: #ff0000;
+  margin: 50px 0;
+}
+.about p,
+.aboutTwo p {
+  font: 400 16px arial;
+  color: #000000cc;
+  line-height: 2;
+  width: 450px;
+}
+.about {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 150px;
+}
+
+.urlAbout h4 {
+  color: #0000001d;
+  font: 800 150px arial;
+}
+.aboutTwo {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 100px;
+}
+.aboutTwo img {
+  width: 550px;
+  object-fit: cover;
+  z-index: 10;
+}
+.aboutTwoText {
+  margin-top: 50px;
+}
+.urlAbout {
+  position: relative;
+  top: 150px;
+}
+.urlAbout img {
+  position: absolute;
+  top: 40px;
+  margin-left: 120px;
+}
+.bgColor {
+  background-color: #fafafa;
+}
+.menu i {
+  display: none;
+}
+
+/* special  */
+.special {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 600px;
+  height: 10vh;
+  margin: 100px 0;
+  margin-left: auto;
+}
+.special h2 {
+  color: #000;
+  font: 700 36px arial;
+  text-align: center;
+  margin: 100px 0;
+}
+.special a {
+  color: #000;
+  background-color: #fff;
+  padding: 20px 50px;
+  font: 600 15px arial;
+  transition: 0.4s;
+}
+.special a:hover {
+  color: red;
+}
+
+/* card */
+.card {
+  position: relative;
+  width: 300px;
+  height: 420px;
+  background-color: #fff;
+  box-shadow: #32325d40 0px 13px 27px -5px, #0000004d 0px 8px 16px -8px;
+}
+.card img {
+  position: absolute;
+  top: 60px;
+  left: 60px;
+}
+.card h5 {
+  padding-top: 360px;
+  padding-left: 30px;
+  font: 600 17px arial;
+}
+.card span {
+  position: absolute;
+  top: 80%;
+  left: 88%;
+  background-color: #333333;
+  color: #fff;
+  font: 600 20px arial;
+  border-radius: 50%;
+  padding: 20px;
+}
+
+.allCard {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 100px;
+}
+
+.card h5 {
+  transition: color 0.4s;
+}
+.card:hover h5 {
+  color: red;
+}
+.card:hover span {
+  background-color: red;
+  transition: 0.4s;
+}
